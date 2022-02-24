@@ -1,4 +1,5 @@
 Summary of flows
+
 1.User can submit product name to be searched, the UI will send request to GET v1/product/{productName} and server will query in table 'products' and response with list of product with size of 10 with information of each product in the list.
 
 2.User can click on the chosen product, then the product's information (returned from searching operations) will be shown in product's detail page.
