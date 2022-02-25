@@ -4,7 +4,7 @@ Summary of flows
 
 2.User can click on the chosen product, then the product's information (returned from searching operations) will be shown in product's detail page.
 
-3.On product's detail page, User can click on 'Add to basket' that will call POST v1/product/add-to-basket with request body contains number of product, User's id and product's id. The server will initial record's and basket's status to active and if there are no basket's id with active basket's status in table 'basket' server will also generate basket's id, if there was a basket' id with active basket's status the record will use that basket's id. Then the server will insert this record to the table with columns : basket_id, basket_status, user_id, product_id, number_of_product, and record_status.
+3.On product's detail page, User can click on 'Add to basket' that will call POST v1/product/add-to-basket with request body contains number of product, User's id and product's id. The server will initial record's and basket's status to active and if there are no basket's id with active basket's status in table 'basket' server will also generate basket's id, if there was a basket' id with active basket's status the record will use that basket's id. Then the server will insert this record to the table with columns : basket_id, basket_status, user_id, product_id, number_of_product, and record_status. Then respond with success.
 
 4.When User enter the basket page, UI will call GET v1/basket/{userId} the Server will query the 'basket' table with user's id = userId, basket_status = active and get first basket_id and query basket table again with that basket_id and record_status = active then for each product_id in the record server will query for product_name in table 'products' then respond with basket's id and a list of product in the basket with each product contains product id, product name, product value (from products table) and number of product (from basket table)
 
@@ -20,4 +20,5 @@ server will query checkout_cashier with checkout_id, call payment gateway API fo
 | Method | URL | Description | Sample Valid Request Body | Sample Valid Response Body | Path Variable Sample Value |
 | --- | --- | --- | --- | --- | --- |
 | GET | v1/product/{keyword} | Find product information by name | N/A | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/GET_v1_product_keyword_response.json) | Nike |
+| POST | v1/product/add-to-basket | Add product to basket | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_product_add-to-basket_request.json) | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_product_add-to-basket_response.json) | N/A |
                                                                                         
