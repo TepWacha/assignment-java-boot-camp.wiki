@@ -9,3 +9,5 @@ Summary of flows
 4.When User enter the basket page, UI will call GET v1/basket/{userId} the Server will query the 'basket' table with user's id = userId, basket_status = active and get first basket_id and query basket table again with that basket_id and record_status = active then for each product_id in the record server will query for product_name in table 'products' then respond with basket's id and a list of product in the basket with each product contains product id, product name, product value (from products table) and number of product (from basket table)
 
 5.When User click on checkout, UI call POST v1/basket/checkout with request body contains basket's id and user's id. This will generate checkout_id, internal call GET v1/basket/{userId}, calculate checkout value, set checkout status to active, and insert a record into table 'checkout_cashier' with columns checkout_id, user_id, list_of_product, checkout_value, checkout_status and then update basket_status in basket table to inactive, then response with success, then UI redirect to shipping page.
+
+6.
