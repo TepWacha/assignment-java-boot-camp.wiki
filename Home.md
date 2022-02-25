@@ -16,4 +16,5 @@ Summary of flows
 server will query checkout_cashier with checkout_id, call payment gateway API for User's payment, insert a record of order to 'confirmed_order' table, set checkout_status in checkout_cashier to inactive, then respond with summary
 
 
-8. UI redirect to summary page mapped with response from number 7                                                                                           
+8. UI redirect to summary page mapped with response from number 7   
+                                                                                        
