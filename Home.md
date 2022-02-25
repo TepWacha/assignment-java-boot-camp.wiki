@@ -22,4 +22,5 @@ server will query checkout_cashier with checkout_id, call payment gateway API fo
 | GET | v1/product/{keyword} | Find product information by name | N/A | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/GET_v1_product_keyword_response.json) | Nike |
 | POST | v1/product/add-to-basket | Add product to basket | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_product_add-to-basket_request.json) | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_product_add-to-basket_response.json) | N/A |
 | GET | v1/basket/{userId} | get current basket information by user's id | N/A | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/GET_v1_basket_userId_response.json) | 1 |
+| POST | v1/basket/checkout | Proceed checkout process | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_basket_checkout_request.json) | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/POST_v1_basket_checkout_response.json) | N/A |
                                                                                         
