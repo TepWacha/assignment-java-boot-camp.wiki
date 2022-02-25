@@ -1,6 +1,6 @@
 Summary of flows
 
-1.User can submit product name to be searched, the UI will send request to GET v1/product/{productName} and server will query in table 'products' and response with list of product with size of 10 with information of each product in the list.
+1.User can submit product name to be searched, the UI will send request to GET v1/product/{keyword} and server will query in table 'products' and response with list of product with size of 10 with information of each product in the list.
 
 2.User can click on the chosen product, then the product's information (returned from searching operations) will be shown in product's detail page.
 
@@ -15,5 +15,9 @@ Summary of flows
 7.On payment page, after fill the form and click confirm to order UI will call POST v1/payment/confirm-to-order with request body contains userId, checkoutId, payment method information, and shipping address 
 server will query checkout_cashier with checkout_id, call payment gateway API for User's payment, insert a record of order to 'confirmed_order' table, set checkout_status in checkout_cashier to inactive, then respond with summary.
 
-8. UI redirect to summary page mapped with response from number 7   
+8. UI redirect to summary page mapped with response from number 7  
+
+| Method | URL | Description | Sample Valid Request Body | Sample Valid Response Body | Path Variable Sample Value |
+| --- | --- | --- | --- | --- | --- |
+| GET | v1/product/{keyword} | Find product information by name | N/A | [JSON](https://github.com/TepWacha/assignment-java-boot-camp/blob/main/GET_v1_product_keyword_response.json) | Nike |
                                                                                         
